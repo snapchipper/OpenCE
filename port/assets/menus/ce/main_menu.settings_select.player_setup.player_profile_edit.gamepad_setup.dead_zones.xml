@@ -56,7 +56,7 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/gamepad_setup/dead_zones/help_strings">
 		<string text=""/>
-		<string text="How far the left stick moves before you move.\nDefault: the game's own, 27%."/>
-		<string text="How far the right stick moves before the view\nturns. Default: the game's own, 27%."/>
+		<string text="Configure the left stick's dead zone.\nThe default is 27%."/>
+		<string text="Configure the right stick's dead zone.\nThe default is 27%."/>
 	</strings>
 </menus>

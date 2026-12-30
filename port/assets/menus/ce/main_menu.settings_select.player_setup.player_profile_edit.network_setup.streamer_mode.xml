@@ -78,9 +78,9 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/network_setup/streamer_mode/help_strings">
 		<string text=""/>
-		<string text="Hide offensive words in names and text from\nother players, maps and mods, as stars."/>
-		<string text="Slurs about race, sexuality, gender and\ndisability."/>
-		<string text="Swearing and sexual words (STRONG AND WORSE\nleaves the mildest showing)."/>
-		<string text="Name-calling and insults that are not slurs."/>
+		<string text="Replace all offensive words with asterisks."/>
+		<string text="Filter slurs about race, sexuality,\ngender and disability."/>
+		<string text="Filter swearing and sexual content."/>
+		<string text="Filter name-calling and insults."/>
 	</strings>
 </menus>

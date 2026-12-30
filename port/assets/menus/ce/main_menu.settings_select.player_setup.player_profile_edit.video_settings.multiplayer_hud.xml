@@ -170,17 +170,17 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/multiplayer_hud/help_strings">
 		<string text=""/>
-		<string text="In multiplayer, whose names are drawn above their\nheads."/>
-		<string text="How large the players' names are drawn."/>
-		<string text="A team game's scoreboard: a column for each team,\nor every player in order of score."/>
-		<string text="Show kills and deaths on the full-screen\nmultiplayer scoreboard."/>
-		<string text="Draw a panel behind the scoreboard, for clearer\ntext."/>
-		<string text="Show who killed whom in the HUD's messages, as\nHalo PC does. OFF: your own kills and deaths."/>
-		<string text="SHOW the text chat, or HIDE it: no lines, and\nits keys and D-pad Up open nothing."/>
-		<string text="The text chat's colors: COLORS, names in their\nteam's color; WHITE, as Custom Edition."/>
-		<string text="Draw a clock at the bottom right in multiplayer,\ncounting up from the start of the game."/>
-		<string text="Count down a time limit's end in the HUD's\nmessages, as Halo PC does."/>
-		<string text="Call the game clock aloud in multiplayer: the\nseconds left, a countdown, and each new minute."/>
-		<string text="The talking timer's voice: 8 plays it as\nrecorded, 10 is 25% louder."/>
+		<string text="Adjust the visibility of player names."/>
+		<string text="Adjust the size of player names."/>
+		<string text="Adjust the layout of the multiplayer scoreboard."/>
+		<string text="Adjust whether kills and deaths are displayed\non the scoreboard."/>
+		<string text="Adjust whether a background appears for\nthe scoreboard."/>
+		<string text="Adjust the visibility of the kill feed."/>
+		<string text="Adjust the visibility of text chat."/>
+		<string text="Adjust the text chat's colors."/>
+		<string text="Adjust the visibility of the match timer."/>
+		<string text="Adjust whether the match timer shows the\ntime elapsed or the time remaining."/>
+		<string text="Adjust announcer voicelines for time remaining."/>
+		<string text="Adjust the volume of the announcer voicelines\nfor time remaining."/>
 	</strings>
 </menus>

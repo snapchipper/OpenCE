@@ -66,6 +66,6 @@
 		<string text=""/>
 		<string text="Download CE maps or approved MCC packages.\nManage sharing and downloaded MCC copies."/>
 		<string text="Hide offensive words in names and text from\nother players, maps and mods, as stars."/>
-		<string text="Link a Discord account, which lets you join\nservers that block VPNs while you use one."/>
+		<string text="Link a Discord account, which lets you join\nservers that require extra verification."/>
 	</strings>
 </menus>

@@ -147,15 +147,15 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/network_setup/help_strings">
 		<string text=""/>
-		<string text="Host and join games over the internet by invite\nlinks; off keeps to the local network."/>
+		<string text="Adjust whether internet play is enabled.\nIf disabled, only local network games can be joined."/>
 		<string text="Let internet play ask the router to forward its\nport, for networks that stop connections."/>
-		<string text="Join the game of an invite link copied before\nswitching to the game."/>
-		<string text="Look for a new version when the game starts."/>
-		<string text="Show the server you play on, its players and its\ninvite in your Discord status. OFF hides them."/>
-		<string text="Download CE maps or approved MCC packages.\nManage sharing and downloaded MCC copies."/>
-		<string text="Hide offensive words in names and text from\nother players, maps and mods, as stars."/>
-		<string text="What the Server Browser lists and its order: the\nsame settings as its Filters screen."/>
-		<string text="Link a Discord account, which lets you join\nservers that block VPNs while you use one."/>
+		<string text="Adjust whether joining a game from the\nclipboard is enabled."/>
+		<string text="Check for OpenCE updates when the game starts."/>
+		<string text="Show OpenCE and your current server as your\nDiscord status."/>
+		<string text="Adjust settings for custom map uploads and\ndownloads."/>
+		<string text="Adjust settings for text filtering."/>
+		<string text="Adjust settings for the server browser."/>
+		<string text="Link a Discord account to access servers that\nrequire extra verification."/>
 		<string text="Sign in with Steam to download MCC's shared files\nand Halo 1 Workshop maps into mcc_maps."/>
 	</strings>
 </menus>

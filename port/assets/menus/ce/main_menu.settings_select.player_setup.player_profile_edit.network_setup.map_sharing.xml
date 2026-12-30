@@ -98,11 +98,11 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/network_setup/map_sharing/help_strings">
 		<string text=""/>
-		<string text="Allow shared map downloads. CE uses players; MCC\nuses the host and asks before downloading."/>
-		<string text="In another's game, send its map to players who\njoin without it, as a torrent's peers do."/>
-		<string text="The most you send of maps to other players, so\nthat the game keeps the rest of your upload."/>
+		<string text="Adjust whether map downloads are allowed."/>
+		<string text="Adjust whether map uploads are allowed."/>
+		<string text="Adjust the file upload speed limit."/>
 		<string text="Compress shared CE and MCC map transfers to\nreduce download size and transfer time."/>
-		<string text="Installed MCC maps, campaign mission order and\noptional Workshop collection folders."/>
-		<string text="Storage and removal of copies received from hosts.\nOriginal packages and saves are kept."/>
+		<string text="Adjust settings for MCC map discovery\nand downloads."/>
+		<string text="View and manage your MCC downloads."/>
 	</strings>
 </menus>

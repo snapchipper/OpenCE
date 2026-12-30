@@ -100,11 +100,11 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/mouse_settings/help_strings">
 		<string text=""/>
-		<string text="How fast the view turns side to side for the\nmouse's movement."/>
-		<string text="How fast the view turns up and down; Same\nturns it as fast as side to side."/>
+		<string text="Adjust the sensitivity of the mouse's horizontal movement."/>
+		<string text="Adjust the sensitivity of the mouse's vertical movement."/>
 		<string text="Moving the mouse forward looks down."/>
-		<string text="Slow and drag the view along with a target while\naiming with the mouse, as with a controller."/>
-		<string text="In first person, turn the view the moment the\nmouse moves, not up to two ticks later."/>
-		<string text="The menus' blue arrow for the mouse, and its size;\nOff shows the system's pointer."/>
+		<string text="Adjust aim assist for mouse control."/>
+		<string text="Force the game to respond immediately to mouse movements."/>
+		<string text="Adjust the size of the mouse cursor.\nOff will show the system's cursor."/>
 	</strings>
 </menus>

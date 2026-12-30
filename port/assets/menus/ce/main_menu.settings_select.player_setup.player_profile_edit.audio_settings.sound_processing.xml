@@ -72,14 +72,14 @@
 	</widget>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/audio_settings/sound_processing/labels">
 		<string text="REVERB:"/>
-		<string text="SURROUND SOUND:"/>
+		<string text="3D AUDIO:"/>
 		<string text="SOUND RESAMPLING:"/>
 		<string text="STEREO DOPPLER:"/>
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/audio_settings/sound_processing/help_strings">
 		<string text=""/>
 		<string text="Adjust whether sounds echo in the environment."/>
-		<string text="Adjust whether surround sound is enabled."/>
+		<string text="Adjust whether 3D HRTF audio is enabled."/>
 		<string text="Adjust whether sound is resampled.\nSinc reduces aliasing; Linear gives a brighter sound."/>
 		<string text="Adjust whether sounds are subject to the doppler effect."/>
 	</strings>
