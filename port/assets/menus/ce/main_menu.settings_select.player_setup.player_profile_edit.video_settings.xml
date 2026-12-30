@@ -77,16 +77,16 @@
 		<string text="GRAPHICS:"/>
 		<string text="USER INTERFACE:"/>
 		<string text="MULTIPLAYER HUD:"/>
-		<string text="FOV AND VIEW:"/>
+		<string text="FIELD OF VIEW:"/>
 		<string text="EXTRA EFFECTS:"/>
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/help_strings">
 		<string text=""/>
-		<string text="Resolution, V-Sync, frame rate and Smooth Motion."/>
-		<string text="Model detail, draw distance, anti-aliasing,\ndynamic lighting and shadows."/>
-		<string text="Main menu, HUD, text and loading screens."/>
-		<string text="Players' names, scoreboard, kill feed, text chat,\nmatch clock and talking timer."/>
-		<string text="Field of view, reticle, first-person weapon\nand passenger camera."/>
-		<string text="Shield effects and first-person legs."/>
+		<string text="Adjust resolution, framerate and motion smoothing."/>
+		<string text="Adjust model detail, draw distance, anti-aliasing\nand shadows."/>
+		<string text="Adjust the appearance of the main menu, HUD\nand loading screen."/>
+		<string text="Adjust multiplayer HUD elements such as\nthe scoreboard and text chat."/>
+		<string text="Adjust field of view, reticle and camera settings."/>
+		<string text="Adjust extra visual effects."/>
 	</strings>
 </menus>

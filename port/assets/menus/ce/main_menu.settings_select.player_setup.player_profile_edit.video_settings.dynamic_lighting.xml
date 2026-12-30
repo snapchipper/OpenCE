@@ -133,14 +133,14 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/dynamic_lighting/help_strings">
 		<string text=""/>
-		<string text="Plasma, grenades, rockets and flame streams cast\nsoft light on nearby surfaces and models."/>
-		<string text="Weapon flashes light nearby surfaces, including\nWarthog and Scorpion guns. Stock effects remain."/>
-		<string text="Swords, plasma charge, fuel rods, Needler and AR\nscreens cast light on nearby surfaces."/>
-		<string text="Jackal and stationary shields cast light\non nearby surfaces."/>
-		<string text="Engine glow and directional headlights illuminate\nvehicles and nearby surfaces."/>
-		<string text="Visible powerups and teleporters cast soft light.\nStock effects and gameplay remain unchanged."/>
-		<string text="Block projectile and emitter light behind walls.\nMuzzle and vehicle lights always use blocking."/>
-		<string text="Shields light their surroundings as they flare.\nOnline: the host's choice."/>
-		<string text="Light Show: three times as far, at full from a\nthird of the flare. Online: the host's choice."/>
+		<string text="Adjust whether plasma, grenades, rockets and flames\ncast light."/>
+		<string text="Adjust whether weapon muzzle flashes cast light."/>
+		<string text="Adjust whether weapons such as the Energy Sword\nand Assault Rifle cast light."/>
+		<string text="Adjust whether Covenant shields cast light."/>
+		<string text="Adjust whether vehicles cast light."/>
+		<string text="Adjust whether powerups and teleporters cast light."/>
+		<string text="Adjust whether walls can block dynamic light."/>
+		<string text="Adjust whether recharging shields cast light.\nA server host can override this setting."/>
+		<string text="Adjust the intensity of recharging shield glow.\nA server host can override this setting."/>
 	</strings>
 </menus>

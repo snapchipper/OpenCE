@@ -132,23 +132,23 @@
 		<string text="DISPLAY MODE:"/>
 		<string text="RESOLUTION:"/>
 		<string text="WINDOW SIZE:"/>
-		<string text="RESOLUTION SCALING:"/>
+		<string text="RESOLUTION SCALE:"/>
 		<string text="V-SYNC:"/>
-		<string text="FRAME RATE LIMIT:"/>
-		<string text="FRAME RATE LIMIT:"/>
-		<string text="SMOOTH MOTION:"/>
+		<string text="FRAMERATE CAP:"/>
+		<string text="FRAMERATE CAP:"/>
+		<string text="FRAME INTERPOLATION:"/>
 		<string text="COLOR DEPTH:"/>
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/display/help_strings">
 		<string text=""/>
-		<string text="Fullscreen takes the display; borderless covers it\nwith a window. F11 switches to the window."/>
-		<string text="What fullscreen and borderless draw at. Fullscreen\nsets the display to it; borderless scales it."/>
-		<string text="The window's size: 4:3, then 16:10, 16:9 and 21:9\n(its edges can also be dragged)."/>
-		<string text="Native draws at the resolution, 75% to 25% that\npart each way; Original, the Xbox's 480 lines."/>
-		<string text="Wait for the display between frames, so that the\npicture never tears."/>
-		<string text="With V-Sync off, the most frames a second. Auto:\ntwice the display's refresh rate."/>
-		<string text="With V-Sync off, the most frames a second. Auto:\ntwice the display's refresh rate."/>
-		<string text="Draw a frame for every display refresh, blending\nbetween the game's 30 ticks a second."/>
-		<string text="10-bit draws smoother skies, fog and glows on a\n10-bit display. From the next start."/>
+		<string text="Set the display mode for the game.\nF11 switches between modes at any time."/>
+		<string text="Set the display resolution for the game."/>
+		<string text="Set the size of the game window."/>
+		<string text="Render at a percentage of the screen resolution.\nOriginal renders at 480p."/>
+		<string text="Vertical sync limits the frame rate to the display's\nrefresh rate."/>
+		<string text="Set a maximum frame rate for the game.\nAuto is twice the display's refresh rate."/>
+		<string text="Set a maximum frame rate for the game.\nAuto is twice the display's refresh rate."/>
+		<string text="Use frame interpolation to create smoother motion."/>
+		<string text="Set the color depth for the game.\nThis setting requires a restart."/>
 	</strings>
 </menus>

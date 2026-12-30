@@ -81,18 +81,18 @@
 		<on event="left_mouse" run="mouse emit accept event"/>
 	</widget>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/fov_viewmodels/labels">
-		<string text="FOV:"/>
-		<string text="RETICLE:"/>
+		<string text="FIELD OF VIEW:"/>
+		<string text="RETICLE SIZE:"/>
 		<string text="VIEWMODEL FOV:"/>
-		<string text="VIEWMODELS:"/>
+		<string text="SHOW VIEWMODELS:"/>
 		<string text="PASSENGER THIRD PERSON:"/>
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/fov_viewmodels/help_strings">
 		<string text=""/>
-		<string text="On foot, horizontal at 16:9, in degrees.\nDefault keeps the stock view."/>
-		<string text="The reticle's size, in percent of the stock\nreticle. Match FOV: it follows the view."/>
-		<string text="The weapon and hands, horizontal at 16:9.\nDefault keeps the weapon's stock view."/>
-		<string text="Draw first-person weapons, hands and attached\nvisuals. Gameplay and sound continue when off."/>
-		<string text="Third-person Warthog and Scorpion passengers in\nthe campaign and co-op. Weapon zoom is disabled."/>
+		<string text="Adjust the camera angle.\nHigher settings may cause motion sickness."/>
+		<string text="Adjust the size of the HUD reticle.\n"/>
+		<string text="Adjust the size of the viewmodel."/>
+		<string text="Set whether to display viewmodels.\nA viewmodel is the first-person view of your weapon."/>
+		<string text="Set whether to view a vehicle passenger seat\nfrom first-person or third-person."/>
 	</strings>
 </menus>

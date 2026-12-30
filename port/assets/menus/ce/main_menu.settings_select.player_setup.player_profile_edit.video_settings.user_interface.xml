@@ -100,11 +100,11 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/user_interface/help_strings">
 		<string text=""/>
-		<string text="PC: Custom Edition's. Xbox: the original's, without\nthe server browser, internet play or these settings."/>
+		<string text="Choose the appearance of the main menu.\nThe Xbox menu hides online multiplayer options."/>
 		<string text="Default lists names. Modern adds thumbnails.\nXbox shows three cards side by side."/>
 		<string text="Default fills the panel. Original centres a smaller\npicture with a border."/>
-		<string text="Draw the HUD from the high-res redraws; off\ndraws the game's own pictures."/>
-		<string text="Draw text and titles with high-res fonts; off\ndraws the game's own."/>
-		<string text="Widen the original loading screen, keeping its\nstock sweep and glow trails."/>
+		<string text="Replace the HUD with a high-resolution version."/>
+		<string text="Replace in-game text with a high-resolution version."/>
+		<string text="Stretch the loading screen to fill the entire display."/>
 	</strings>
 </menus>

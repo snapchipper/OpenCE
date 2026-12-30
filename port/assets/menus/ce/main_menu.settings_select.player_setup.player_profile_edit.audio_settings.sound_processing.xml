@@ -72,15 +72,15 @@
 	</widget>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/audio_settings/sound_processing/labels">
 		<string text="REVERB:"/>
-		<string text="3D HRTF:"/>
-		<string text="RESAMPLER:"/>
+		<string text="SURROUND SOUND:"/>
+		<string text="SOUND RESAMPLING:"/>
 		<string text="STEREO DOPPLER:"/>
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/audio_settings/sound_processing/help_strings">
 		<string text=""/>
-		<string text="Echo sounds as the place you are in does, and\nmuffle those behind walls, as the Xbox did."/>
-		<string text="Xbox-style directional sound for headphones\nand speakers. On by default."/>
-		<string text="Xbox models the original sound. Sinc reduces\naliasing; linear gives a brighter sound."/>
-		<string text="Shift stereo sounds' pitch as they come and go,\nas 3D sounds' is. The Xbox played them flat."/>
+		<string text="Adjust whether sounds echo in the environment."/>
+		<string text="Adjust whether surround sound is enabled."/>
+		<string text="Adjust whether sound is resampled.\nSinc reduces aliasing; Linear gives a brighter sound."/>
+		<string text="Adjust whether sounds are subject to the doppler effect."/>
 	</strings>
 </menus>

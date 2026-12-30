@@ -145,12 +145,12 @@
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/shadows/help_strings">
 		<string text=""/>
-		<string text="Choose a shadow mode supported by your GPU.\nApplies on next map load."/>
-		<string text="Shadow map size. For Modern shadows, use 2048 on\nmid-range or faster GPUs and 1024 on lower-end GPUs."/>
-		<string text="Fast uses fewer samples. PCSS gives wider, softer\nshadow edges. Applies on next map load."/>
-		<string text="Use the outdoor sky light to cast shadows\nwith the selected Modern shadow mode."/>
-		<string text="Extend Sun Shadows into the distance and\ntoward scoped targets. Applies on next map load."/>
-		<string text="On adds the sky's sunlight colour. Off keeps\nthe map's baked lighting and casts sun shadows."/>
+		<string text="Adjust the shadow mode for the game.\nThis setting applies on next map load."/>
+		<string text="Adjust the shadow resolution.\nHigher values create sharper shadows."/>
+		<string text="Adjust the shadow filtering method.\nThis setting applies on next map load."/>
+		<string text="Allow the map's sun to create shadows.\nThis setting applies on next map load."/>
+		<string text="Allow the map's sun to create shadows at further distances.\nThis setting applies on next map load."/>
+		<string text="Allow the map's sun to tint lighting."/>
 		<string text="Near sun shadow range in world units. Distant Sun\nShadows extend coverage. Applies on next map load."/>
 		<string text="Default blends detail. Cheaper saves GPU memory\nwith a sharper transition. Applies on next map load."/>
 		<string text="Cast shadows from light fixtures, emissive\nsurfaces and the flashlight beam."/>

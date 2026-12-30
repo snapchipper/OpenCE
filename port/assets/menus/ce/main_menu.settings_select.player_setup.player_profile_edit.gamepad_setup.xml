@@ -146,22 +146,22 @@
 		<string text="STICK LAYOUT:"/>
 		<string text="VIBRATION:"/>
 		<string text="IN-GAME HELP:"/>
-		<string text="BUTTON REMAPPING"/>
-		<string text="BUTTON APPEARANCE"/>
-		<string text="STICK DEAD ZONES"/>
+		<string text="BUTTON SETTINGS:"/>
+		<string text="BUTTON APPEARANCE:"/>
+		<string text="STICK DEAD ZONES:"/>
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/gamepad_setup/help_strings">
 		<string text=""/>
-		<string text="How fast the right stick turns the view."/>
-		<string text="Pushing the right stick up looks down."/>
-		<string text="Flying vehicles pitch as aircraft do: pushing up\nflies down."/>
-		<string text="Level the view while walking."/>
-		<string text="Which of the controller's buttons does what (not\nthe keyboard's: Controls Setup sets those)."/>
-		<string text="Which stick moves and which looks."/>
-		<string text="Rumble the controller."/>
-		<string text="Show the game's hints about its controls."/>
-		<string text="Custom button layouts for P1-P4.\nUse / Reload stays combined."/>
-		<string text="Keyboard/controller glyphs and PC-menu legends.\nGameplay controller art needs High-Res HUD."/>
-		<string text="How far each stick moves before it does\nanything."/>
+		<string text="Adjust the sensitivity of the look controls."/>
+		<string text="Adjust whether the look controls are inverted."/>
+		<string text="Adjust whether the look controls are inverted while\nflying an air vehicle."/>
+		<string text="Adjust whether the view centers automatically\nwhile moving."/>
+		<string text="Adjust the button layout for the controller."/>
+		<string text="Adjust the stick layout for the controller."/>
+		<string text="Adjust whether controller vibration is enabled."/>
+		<string text="Enable in-game tutorials."/>
+		<string text="Adjust custom button layouts for controllers."/>
+		<string text="Adjust the appearance of the controller button icons."/>
+		<string text="Adjust the deadzones for the controller sticks."/>
 	</strings>
 </menus>

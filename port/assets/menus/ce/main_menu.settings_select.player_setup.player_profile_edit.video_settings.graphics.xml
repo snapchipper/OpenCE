@@ -130,28 +130,28 @@
 		<on event="left_mouse" run="mouse emit accept event"/>
 	</widget>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/graphics/labels">
-		<string text="SHOW FRAMES:"/>
+		<string text="FRAMERATE COUNTER:"/>
 		<string text="ANTI-ALIASING:"/>
 		<string text="ANTI-ALIASING:"/>
 		<string text="TEXTURE FILTERING:"/>
 		<string text="PER-PIXEL LIGHTING:"/>
 		<string text="MODEL DETAIL:"/>
-		<string text="DRAW DISTANCE:"/>
+		<string text="RENDER DISTANCE:"/>
 		<string text="DYNAMIC LIGHTING:"/>
 		<string text="SHADOWS:"/>
 		<string text="SCREEN EFFECTS:"/>
 	</strings>
 	<strings name="main_menu/settings_select/player_setup/player_profile_edit/video_settings/graphics/help_strings">
 		<string text=""/>
-		<string text="Draw the frame rate at the bottom right of a game,\ncounted over half a second."/>
-		<string text="Smooth jagged edges, which the Xbox did not. FXAA\nand SMAA are cheap; SSAA and MSAA are sharper."/>
-		<string text="Smooth jagged edges, which the Xbox did not. FXAA\nis cheap; MSAA is sharper."/>
-		<string text="Keep floors and walls sharp at a grazing angle,\nwhich the Xbox did not. Off: as the Xbox."/>
-		<string text="Light models for each pixel, without the facets\nof the Xbox's lighting for each vertex."/>
-		<string text="Stock picks models' detail by the Xbox's 480 lines;\nnative by this display's; highest, always the best."/>
-		<string text="How far the level is drawn, in world units:\nDefault 1024 as stock, Medium 2048, High 4096."/>
-		<string text="Light from weapons, projectiles, vehicles\nand shields."/>
-		<string text="Choose the shadow system and shadow map size."/>
+		<string text="Display the framerate in the bottom right corner\nof the screen."/>
+		<string text="Anti-aliasing reduces jagged artifacts on geometry.\nMore samples result in a crisper image."/>
+		<string text="Anti-aliasing reduces jagged artifacts on geometry.\nMore samples result in a crisper image."/>
+		<string text="Texture filtering improves texture quality on\ngeometry that is parallel to your line of sight."/>
+		<string text="Per-pixel lighting smooths out the appearance of\nlit geometry."/>
+		<string text="Set the level of detail for geometry.\nHigher quality reduces pop-in at further distances."/>
+		<string text="Adjust the world render distance."/>
+		<string text="Adjust dynamic lighting effects."/>
+		<string text="Adjust shadow filtering and resolution."/>
 		<string text="Adjust the glow around bright highlights\nand sunlit sand."/>
 	</strings>
 </menus>
